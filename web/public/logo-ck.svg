@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .wordmark {
+        font-family: "Futura", "ITC Avant Garde Gothic", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 600;
+        fill: #0a0a0a;
+        letter-spacing: 0.42em;
+      }
+      .sub {
+        font-family: "Futura", "ITC Avant Garde Gothic", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 400;
+        fill: #52525b;
+        letter-spacing: 0.55em;
+      }
+    </style>
+  </defs>
+
+  <rect width="600" height="600" class="bg" />
+
+  <path
+    d="M 70 70 H 530 V 276 A 24 24 0 0 0 530 324 V 530 H 70 V 324 A 24 24 0 0 0 70 276 Z"
+    fill="none"
+    stroke="#0a0a0a"
+    stroke-width="2"
+  />
+
+  <g>
+    <path
+      d="M 135 225 H 275 V 247 L 171 393 H 278 V 418 H 130 V 396 L 234 250 H 135 Z"
+      fill="#0a0a0a"
+    />
+    <path
+      d="M 302 145 H 398 C 442 145 468 168 468 208 C 468 237 451 259 424 270 C 458 280 478 306 478 343 C 478 390 446 418 396 418 H 302 Z
+         M 334 174 V 259 H 392 C 421 259 436 242 436 214 C 436 188 420 174 392 174 Z
+         M 334 286 V 389 H 395 C 428 389 446 372 446 341 C 446 307 425 286 390 286 Z"
+      fill="#0a0a0a"
+    />
+  </g>
+
+  <rect x="95" y="276" width="410" height="44" fill="#ffffff" />
+  <line x1="115" y1="276" x2="485" y2="276" stroke="#0a0a0a" stroke-width="1" />
+  <line x1="115" y1="320" x2="485" y2="320" stroke="#0a0a0a" stroke-width="1" />
+
+  <text x="306" y="305" text-anchor="middle" font-size="22" class="wordmark">
+    ZWABILLET
+  </text>
+
+  <text x="305" y="482" text-anchor="middle" font-size="10" class="sub">
+    KINSHASA • RDC
+  </text>
+</svg>
